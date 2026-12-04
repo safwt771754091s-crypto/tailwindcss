@@ -8,7 +8,7 @@
     "upgrade": "node scripts/upgrade.mjs"
   },
   "dependencies": {
-    "next": "16.2.7",
+    "next": "16.4.5",
     "react": "19.2.7",
     "react-dom": "19.2.7",
     "tailwindcss": "^3"
